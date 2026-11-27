@@ -1,6 +1,3 @@
-# Gene Expression Normalization
-Comparative analysis of microarray and RNA-seq normalization methods using R and Bioconductor.
-
 # Comparative Analysis of Gene Expression Normalization
 
 A computational comparison of normalization methods in microarray and RNA-seq gene expression data using R and Bioconductor.
