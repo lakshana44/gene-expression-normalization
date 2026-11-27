@@ -1,0 +1,6 @@
+"Metric","Value"
+"DESeq2 significant genes",3993
+"edgeR/TMM significant genes",3704
+"Significant in both",3418
+"Significant in either",4279
+"Jaccard similarity",0.798784762795046
